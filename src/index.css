@@ -1,0 +1,15 @@
+@import url("https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+
+@import "tailwindcss";
+
+@theme {
+	/* Colors */
+	--color-primary: #301534;
+	--color-secondary: #ad28eb;
+	--color-tertiary: #8b6990;
+
+	--color-body-primary: #f8eeff;
+
+	/* Font Family */
+	--font-family-primary: "Work Sans", sans-serif;
+}
